@@ -19,7 +19,6 @@ export function selectColor(
   let hash = 0
 
   for (let i = 0; i < namespace.length; i++) {
-    // eslint-disable-next-line unicorn/prefer-code-point
     hash = (hash << 5) - hash + namespace.charCodeAt(i)
     // eslint-disable-next-line unicorn/prefer-math-trunc
     hash |= 0 // Convert to 32bit integer

@@ -60,7 +60,7 @@
     "test": "vitest",
     "test:coverage": "vitest --project node --coverage",
     "play": "vite playground",
-    "typecheck": "tsgo --noEmit",
+    "typecheck": "tsc --noEmit",
     "format": "prettier --cache --write .",
     "release": "bumpp",
     "prepublishOnly": "pnpm run build"
@@ -68,18 +68,16 @@
   "devDependencies": {
     "@sxzz/eslint-config": "^8.9.2",
     "@sxzz/prettier-config": "^2.4.0",
-    "@types/debug": "^4.1.13",
     "@types/node": "^26.6.11",
-    "@typescript/native-preview": "7.0.0-dev.20260707.2",
     "@vitest/browser-playwright": "^5.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "bumpp": "^12.3.0",
-    "debug": "^4.4.3",
     "eslint": "^10.16.0",
     "playwright": "^1.65.2",
     "prettier": "^3.10.2",
     "tsdown": "^0.23.8",
     "typescript": "^6.0.3",
+    "typescript-next": "npm:typescript@^7.1.1-rc",
     "vite": "^8.4.2",
     "vitest": "^5.1.2"
   },

@@ -28,8 +28,10 @@ const colors: number[] =
       ]
     : [6, 2, 3, 4, 5, 1]
 
+const DEBUG_ENV_RE = /^debug_/i
+
 const inspectOpts: InspectOptions = Object.keys(env)
-  .filter((key) => /^debug_/i.test(key))
+  .filter((key) => DEBUG_ENV_RE.test(key))
   .reduce<Record<string, any>>((obj, key) => {
     // Camel-case
     const prop = key
